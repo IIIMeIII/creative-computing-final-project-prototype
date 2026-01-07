@@ -325,11 +325,12 @@ MonoBehaviour:
   rb2D: {fileID: 570554679}
   moveSpeed: 5
   jumpHeight: 10
+  maxJumps: 2
   groundCheckPos: {fileID: 1883046434}
-  groundCheckSize: {x: 0.5, y: 0.5}
+  groundCheckSize: {x: 0.45, y: 0.03}
   groundLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 8
 --- !u!114 &570554677
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -466,17 +467,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.00031784177, y: -0.021530032}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    oldSize: {x: 1.0434783, y: 1.0434783}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.8784221, y: 1.0083127}
   m_EdgeRadius: 0
 --- !u!50 &570554679
 Rigidbody2D:
@@ -494,7 +495,7 @@ Rigidbody2D:
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: fe73d14e80b43b34c882ee3e1dabe401, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -552,9 +553,9 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: -1826952330918056546, guid: 63523375d4a12354f9b52c65c8b92cb5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_FlipX: 0
+  m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
   m_Size: {x: 1, y: 1}
@@ -677,7 +678,7 @@ GameObject:
   - component: {fileID: 1090973473}
   - component: {fileID: 1090973471}
   - component: {fileID: 1090973472}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Platforms
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2144,7 +2145,7 @@ Transform:
   m_GameObject: {fileID: 1883046433}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.5, z: 0}
+  m_LocalPosition: {x: 0, y: -0.54, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
