@@ -21,7 +21,7 @@ public class PlayerMovement : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        // get RigidBody2D component and assign it to variable
+        // initialise rigidbody component
         rb2D = GetComponent<Rigidbody2D>();
     }
 
