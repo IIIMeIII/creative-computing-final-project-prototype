@@ -79,6 +79,17 @@ public class BuildingCreator : Singleton<BuildingCreator> {
         }
     }
 
+    private Tilemap tilemap {
+        get {
+            if(selectedObject != null && selectedObject.Category.Tilemap != null) {
+                // return tilemap if the selected object is not null and has a tilemap
+                return selectedObject.Category.Tilemap;
+            }
+
+            return defaultMap;
+        }
+    }
+
     // get item information from BuildingButtonHandler
     public void ObjectSelected(BuildingObjectBase obj) {
         SelectedObject = obj;
@@ -113,7 +124,7 @@ public class BuildingCreator : Singleton<BuildingCreator> {
 
     private void DrawTile() {
         // select tilemap
-        defaultMap.SetTile(currentGridPos, tileBase);
+        tilemap.SetTile(currentGridPos, tileBase);
     }
 
     private void UpdatePreviewMap() {
