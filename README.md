@@ -10,8 +10,9 @@ This is the prototype for Creative Computing Final Project. There is a player wi
 To use this project you must have **Unity 6.3 LTS (6000.3.4f1)**. You will also need a Unity account.
 **Where to download:**
 [text](https://unity.com/download)
+*System requirements are listed on this page*
 
-**You will be prompted to download the Unity Hub where it will then direct you to install an editor**
+**You will be prompted to download the Unity Hub where it will then direct you to install the engine**
 **YOU MUST INSTALL Unity 6.3 LTS (6000.3.4f1) TO OPEN THIS PROJECT**
 
 After you have cloned this repository, you can add the project from your local storage in the **"Projects"** tab in the Unity Hub.
