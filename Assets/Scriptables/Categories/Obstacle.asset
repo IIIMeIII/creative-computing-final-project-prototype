@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 19ff9f0a930a5be44949837b0a6fdea3, type: 3}
   m_Name: Obstacle
   m_EditorClassIdentifier: Assembly-CSharp::BuildingCategory
-  sortingOrder: 0
+  sortingOrder: -4
